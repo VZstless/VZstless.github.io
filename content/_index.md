@@ -1,5 +1,5 @@
 +++
-title = "VZstless aka Victrix Cheung"
+title = "VZstless aka Tsukishi Shizuyo （月師　静夜）"
 template = "homepage.html"
 
 [extra]
