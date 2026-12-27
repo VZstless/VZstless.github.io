@@ -21,8 +21,9 @@ menu = [
   { name = "/posts", url = "/posts", weight = 1 },
   { name = "/tags", url = "/tags", weight = 2 },
   { name = "/dn42", url = "/dn42", weight = 3 },
-  { name = "/friends", url = "/friends", weight = 4 },
-  { name = "/search", url = "/search", weight = 5 },
+  { name = "/QSO", url = "/QSO", weight = 4 },
+  { name = "/friends", url = "/friends", weight = 5 },
+  { name = "/search", url = "/search", weight = 6 },
 ]
 mathjax = true
 mathjax_dollar_inline_enable = true
