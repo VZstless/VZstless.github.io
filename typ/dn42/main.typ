@@ -28,18 +28,12 @@ Registry Email: `vzstless@gmail.com` \
 
 Please contact me to get the port number of endpoint as I prefer to choose a random one among prime numbers between 2 and 65535. I don't like the traditional way to set last five digitals of your ASN as my endpoints.
 
-=== Viola
+=== Viola (deprecated)
 
-Location: NYC, USA \
-Provider: DigitalOcean \
-Public IPv6 Address: `2604:a880:0:202a:0:1:5397:d000` \
-DN42 IPv6 Address: `fd50:ffed:6425:53::59` \
-DN42 IPv6 Link-local Address: `fe80::258` \
-Wireguard Public Key: `5phrxRepPFrjZLx7qFeR/jwzd/c87hD1QBttOAcZSWE=` \
-Endpoint: `CONTACT ME TO GET` \
-
-=== Donner
-
-Location: Shanghai, CHN \
-(This node is under construction.) \
-
+#strike[Location: NYC, USA ]\
+#strike[Provider: DigitalOcean ]\
+#strike[Public IPv6 Address: `2604:a880:0:202a:0:1:5397:d000` ]\
+#strike[DN42 IPv6 Address: `fd50:ffed:6425:53::59` ]\
+#strike[DN42 IPv6 Link-local Address: `fe80::258` ]\
+#strike[Wireguard Public Key: `5phrxRepPFrjZLx7qFeR/jwzd/c87hD1QBttOAcZSWE=` ]\
+#strike[Endpoint: `CONTACT ME TO GET` ]\
